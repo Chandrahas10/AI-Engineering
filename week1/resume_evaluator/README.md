@@ -1,5 +1,6 @@
 # AI Resume Evaluator
 
+deplyed rul :https://resume-evaluator-xb7h.onrender.com/
 An AI-powered resume screening and ranking application built using **FastAPI, Groq LLM, and Python**. It evaluates candidate resumes against a given Job Description (JD), identifies relevant and missing skills, generates an evaluation summary, and ranks multiple candidates based on their suitability.
 
 ## 1. Project Overview
